@@ -1,0 +1,47 @@
+body {
+  padding-top: 56px;
+}
+
+.hero {
+  background-image:
+    linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.3)
+    ),
+    url("../assets/img/header-btt.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 60vh;
+
+  display: flex;
+  align-items: flex-end;   /* 👈 baja el contenido */
+}
+
+
+.hero .container {
+  animation: fadeUp 1s ease-out;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 45vh;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
